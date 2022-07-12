@@ -2,10 +2,10 @@ Meeting minutes and recordings
 
 # Initial Meeting
 
-## Recording
+**Recording**
 
 - http://...
 
-## Notes
+**Notes**
 
 - ...
