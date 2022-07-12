@@ -1,1 +1,1 @@
-Welcome to the ITC205 wiki!
+Push Messaging: [Discord](https://discord.gg/eAMWJ2r4)
