@@ -28,9 +28,9 @@ Record of meeting:
 - Agreed on meeting schedule. Weekly meetings will be held on Thursdays 6PM AEST. The group noted we may need flexiblity if A2 oversight meetings fall on a Thursday.
 - Formalised a team charter draft
 - Formalised task allocation
-- AMR: Person 1
--- Elliot: Person 2
--- Haynes: Person 3
+  - AMR: Person 1
+  - Elliot: Person 2
+  - Haynes: Person 3
 
 Action Items following meeting:
 
