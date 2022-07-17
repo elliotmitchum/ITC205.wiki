@@ -1,2 +1,2 @@
-- [Discord](https://discord.gg/eAMWJ2r4)
+- [Discord](https://discord.gg/eAMWJ2r4) (Push Notifications)
 - [Team Charter](https://docs.google.com/document/d/1bqz_L7yRqVUWnN8FigvPsRJD4TLiCVhbOLLiFQzoHm4/edit)
