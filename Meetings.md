@@ -38,10 +38,10 @@ Action Items following meeting:
 - Elliot to determine how assignment 1 is formally submitted
 - Send email to James with preferred meeting time
 - AMR and Haynes to setup Github accounts and prepare development environments 
-- Create Github accounts
-- Provide Elliot with Github usernames
-- Ensure access to repository and Github Project & Wiki
-- Elliot to assign tasks in Github Project
+  - Create Github accounts
+  - Provide Elliot with Github usernames
+  - Ensure access to repository and Github Project & Wiki
+  - Elliot to assign tasks in Github Project
 
 Minutes confirmed:
 
